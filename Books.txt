@@ -1,0 +1,21 @@
+Book ID	Book Name	Author	Stock Quantity
+1001	 Sefiller	 Victor Hugo	5
+1002	 Suc ve Ceza	 Fyodor Dostoyevski	3
+1003	 SimyacÃ½	 Paulo Coelho	4
+1004	 Satranc	 Stefan Zweig	2
+1005	 KuÃ§uk Prens	 Antoine de Saint-ExupÃ©ry	1
+1006	Ãki Sehrin Hikayesi	Charles Dickens	4
+1007	Hobbit	J. R. R. Tolkien	3
+1008	SimyacÃ½	Paulo Coelho	2
+1009	MartÃ½ Jonathan Livingston	Richard Bach	5
+1010	SavaÃ¾ ve BarÃ½s	Leo Tolstoy	2
+1011	Gazap Uzumleri	John Steinbeck	8
+1012	Insan Neyle Yasar	Lev NikolayeviÃ§ Tolstoy	1
+1013	Beyaz Zambaklar Ulkesinde	Grigori Petrov	2
+1014	UC Silahsorler	Alexandre Dumas	4
+1015	Nefes Almak Icin	George Orwel	6
+1016	Oliver Twist	Charles Dickens	3
+1017	Moby Dick	Herman Melville	4
+1018	Beyaz Dis	Jack London	2
+1019	Nutuk	Mustafa Kemal Ataturk	9
+1020	Devlet	Platon	1
